@@ -30,7 +30,6 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@500&amp;icon_names=arrow_forward,call,design_services,grid_view,groups,location_on,mail&amp;display=block" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
     <script src="https://cdn.jsdelivr.net/npm/js-confetti@0.13.1/dist/js-confetti.browser.js" defer></script>
     <script src="script.js" defer></script>
@@ -42,12 +41,67 @@
     <header class="header shell">
         <a class="brand brand-long" href="#top" aria-label="FaberLab — на главную"><img src="public/assets/9f038b1b25c83ef1dbdeb49d893ff693677ec7a3.svg" alt="FaberLab"></a>
         <nav class="navigation" aria-label="Основная навигация">
-            <a href="#cases" aria-label="Кейсы"><span class="material-symbols-outlined nav-icon" aria-hidden="true">grid_view</span><span class="nav-label">Кейсы</span></a>
-            <a href="#services" aria-label="Услуги"><span class="material-symbols-outlined nav-icon" aria-hidden="true">design_services</span><span class="nav-label">Услуги</span></a>
-            <a href="#contact" aria-label="Контакты"><span class="material-symbols-outlined nav-icon" aria-hidden="true">mail</span><span class="nav-label">Контакты</span></a>
+            <a href="#cases" aria-label="Кейсы"><svg class="lucide-icon" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="7" height="7" x="3" y="3" rx="1" />
+  <rect width="7" height="7" x="14" y="3" rx="1" />
+  <rect width="7" height="7" x="14" y="14" rx="1" />
+  <rect width="7" height="7" x="3" y="14" rx="1" />
+</svg><span class="nav-label">Кейсы</span></a>
+            <a href="#services" aria-label="Услуги"><svg class="lucide-icon" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="18" height="18" x="3" y="3" rx="2" />
+  <path d="M3 9h18" />
+  <path d="M9 21V9" />
+</svg><span class="nav-label">Услуги</span></a>
+            <a href="#contact" aria-label="Контакты"><svg class="lucide-icon" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+  <rect x="2" y="4" width="20" height="16" rx="2" />
+</svg><span class="nav-label">Контакты</span></a>
         </nav>
         <a class="button button-light header-button" href="#contact">Обсудить проект
-            <span class="material-symbols-outlined icon" aria-hidden="true">arrow_forward</span></a>
+            <svg class="lucide-icon" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></a>
     </header>
     <main class="shell">
         <section class="hero" aria-labelledby="hero-title">
@@ -62,14 +116,45 @@
                     <div class="hero-stickers-set">
                         <span class="sticker sticker-raspberry hero-sticker hero-sticker-architecture">АРХИТЕКТУРА</span>
                         <span class="sticker sticker-lime hero-sticker hero-sticker-design">ПРОЕКТИРОВАНИЕ</span>
-                        <span class="sticker sticker-raspberry hero-sticker hero-sticker-code">ДИЗАЙН + КОД <span class="material-symbols-outlined icon" aria-hidden="true">arrow_forward</span></span>
+                        <span class="sticker sticker-raspberry hero-sticker hero-sticker-code">ДИЗАЙН + КОД <svg class="lucide-icon" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></span>
                         <span class="sticker sticker-lime hero-sticker hero-sticker-launch">ОТ ИДЕИ ДО ЗАПУСКА</span>
                         <span class="sticker sticker-raspberry hero-sticker hero-sticker-ixd">IXD</span>
                         <span class="sticker sticker-lime hero-sticker hero-sticker-devops">DEVOPS</span>
                         <span class="sticker sticker-lime hero-sticker hero-sticker-load">ВЫСОКИЕ НАГРУЗКИ</span>
+                        <span class="sticker sticker-raspberry hero-sticker hero-sticker-analytics">АНАЛИТИКА</span>
+                        <span class="sticker sticker-lime hero-sticker hero-sticker-ai">AI</span>
+                        <span class="sticker sticker-raspberry hero-sticker hero-sticker-product">ПРОДУКТ</span>
+                        <span class="sticker sticker-lime hero-sticker hero-sticker-web">WEB</span>
+                        <span class="sticker sticker-raspberry hero-sticker hero-sticker-research">ИССЛЕДОВАНИЯ</span>
                     </div>
                     <div class="hero-stickers-set hero-stickers-set-copy">
-                        <span class="sticker sticker-raspberry">АРХИТЕКТУРА</span><span class="sticker sticker-lime">ПРОЕКТИРОВАНИЕ</span><span class="sticker sticker-raspberry">ДИЗАЙН + КОД <span class="material-symbols-outlined icon" aria-hidden="true">arrow_forward</span></span><span class="sticker sticker-lime">ОТ ИДЕИ ДО ЗАПУСКА</span><span class="sticker sticker-raspberry">IXD</span><span class="sticker sticker-lime">DEVOPS</span><span class="sticker sticker-lime">ВЫСОКИЕ НАГРУЗКИ</span>
+                        <span class="sticker sticker-raspberry">АРХИТЕКТУРА</span><span class="sticker sticker-lime">ПРОЕКТИРОВАНИЕ</span><span class="sticker sticker-raspberry">ДИЗАЙН + КОД <svg class="lucide-icon" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></span><span class="sticker sticker-lime">ОТ ИДЕИ ДО ЗАПУСКА</span><span class="sticker sticker-raspberry">IXD</span><span class="sticker sticker-lime">DEVOPS</span><span class="sticker sticker-lime">ВЫСОКИЕ НАГРУЗКИ</span><span class="sticker sticker-raspberry">АНАЛИТИКА</span><span class="sticker sticker-lime">AI</span><span class="sticker sticker-raspberry">ПРОДУКТ</span><span class="sticker sticker-lime">WEB</span><span class="sticker sticker-raspberry">ИССЛЕДОВАНИЯ</span>
                     </div>
                 </div>
             </div>
@@ -134,7 +219,20 @@
                             B2B-порталов и внутренних систем.</p>
                         <p class="service-list">Интернет-магазины · Лендинги · ERP/CRM<br>B2B-порталы · Личные кабинеты
                             · Интеграции</p></div>
-                    <a class="button button-light" href="#contact">Обсудить проект <span class="material-symbols-outlined icon" aria-hidden="true">arrow_forward</span></a>
+                    <a class="button button-light" href="#contact">Обсудить проект <svg class="lucide-icon" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></a>
                 </article>
                 <article class="service">
                     <div class="service-content"><p class="eyebrow">03 / УСЛУГА</p>
@@ -142,7 +240,20 @@
                         <p>Анализируем процессы компании, находим задачи для автоматизации и внедряем ИИ-решения — от
                             обработки данных до создания ИИ-агентов.</p>
                         <p class="service-list">Аудит процессов · ИИ-агенты · Автоматизация задач<br>Интеграции · Бизнес-анализ</p></div>
-                    <a class="button button-light" href="#contact">Обсудить проект <span class="material-symbols-outlined icon" aria-hidden="true">arrow_forward</span></a>
+                    <a class="button button-light" href="#contact">Обсудить проект <svg class="lucide-icon" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></a>
                 </article>
             </div>
         </section>
@@ -152,8 +263,34 @@
             </div>
             <div class="contact-body">
                 <div class="contact-details">
-                    <a class="contact-link" href="mailto:faberlab@mail.ru">faberlab@inbox.ru<span class="material-symbols-outlined icon" aria-hidden="true">arrow_forward</span></a>
-                    <a class="contact-link" href="tel:+79118117455">+7 (911) 811 74-55<span class="material-symbols-outlined icon" aria-hidden="true">arrow_forward</span></a>
+                    <a class="contact-link" href="mailto:faberlab@mail.ru">faberlab@inbox.ru<svg class="lucide-icon" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></a>
+                    <a class="contact-link" href="tel:+79118117455">+7 (911) 811 74-55<svg class="lucide-icon" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></a>
                 </div>
                 <form class="contact-form" id="contact-form" data-endpoint="https://formsubmit.co/ajax/faberlab@inbox.ru" novalidate>
                     <div class="form-row"><label>Как к вам обращаться?
@@ -165,7 +302,20 @@
                     <label class="honeypot" aria-hidden="true">Сайт<input name="_honey" tabindex="-1" autocomplete="off"></label>
                     <div class="form-bottom">
                         <button class="button button-dark" type="submit"><span class="button-label">Отправить заявку</span>
-                            <span class="material-symbols-outlined icon" aria-hidden="true">arrow_forward</span></button>
+                            <svg class="lucide-icon" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></button>
                         <p>Нажимая «Отправить заявку», вы соглашаетесь на обработку персональных данных.</p></div>
                     <p class="form-status" role="status" aria-live="polite"></p>
                 </form>
@@ -186,19 +336,57 @@
                 <p>Создаём цифровые продукты для смелых идей.</p>
             </div>
             <div class="site-footer-group">
-                <p class="site-footer-label"><span class="material-symbols-outlined footer-icon" aria-hidden="true">mail</span>Контакты</p>
-                <a class="footer-item" href="mailto:faberlab@inbox.ru"><span class="material-symbols-outlined footer-icon" aria-hidden="true">mail</span>faberlab@inbox.ru</a>
-                <a class="footer-item" href="tel:+79118117455"><span class="material-symbols-outlined footer-icon" aria-hidden="true">call</span>+7 (911) 811 74-55</a>
+                <p class="site-footer-label">Контакты</p>
+                <a class="footer-item" href="mailto:faberlab@inbox.ru"><svg class="lucide-icon" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+  <rect x="2" y="4" width="20" height="16" rx="2" />
+</svg>faberlab@inbox.ru</a>
+                <a class="footer-item" href="tel:+79118117455"><svg class="lucide-icon" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
+</svg>+7 (911) 811 74-55</a>
             </div>
             <div class="site-footer-group">
-                <p class="site-footer-label"><span class="material-symbols-outlined footer-icon" aria-hidden="true">groups</span>Команда</p>
-                <p class="footer-item"><span class="material-symbols-outlined footer-icon" aria-hidden="true">groups</span>FaberLab team</p>
-                <p class="footer-item"><span class="material-symbols-outlined footer-icon" aria-hidden="true">location_on</span>Санкт-Петербург</p>
+                <p class="site-footer-label">Команда</p>
+                <p class="footer-item">FaberLab team</p>
+                <p class="footer-item"><svg class="lucide-icon" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" />
+</svg>Санкт-Петербург</p>
             </div>
             <div class="site-footer-bottom">
                 <p>© <span data-copyright-years>2025–2026</span> FaberLab</p>
                 <nav aria-label="Навигация в подвале">
-                    <a href="#cases"><span class="material-symbols-outlined footer-icon" aria-hidden="true">grid_view</span>Кейсы</a><span>/</span><a href="#services"><span class="material-symbols-outlined footer-icon" aria-hidden="true">design_services</span>Услуги</a><span>/</span><a href="#contact"><span class="material-symbols-outlined footer-icon" aria-hidden="true">mail</span>Контакты</a>
+                    <a href="#cases">Кейсы</a><span>/</span><a href="#services">Услуги</a><span>/</span><a href="#contact">Контакты</a>
                 </nav>
             </div>
         </footer>

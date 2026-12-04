@@ -166,3 +166,55 @@ if (form) {
     });
 }
 
+
+// The hero stickers react to the speed of the mouse entering them.
+if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    let lastPointer = null;
+    let speed = {x: 0, y: 0};
+    window.addEventListener('pointermove', event => {
+        if (event.pointerType !== 'mouse') return;
+        if (lastPointer) {
+            const dt = Math.max(1, event.timeStamp - lastPointer.time);
+            speed = {x: (event.clientX - lastPointer.x) / dt, y: (event.clientY - lastPointer.y) / dt};
+        }
+        lastPointer = {x: event.clientX, y: event.clientY, time: event.timeStamp};
+    }, {passive: true});
+    document.querySelectorAll('.hero-stickers .sticker').forEach(sticker => {
+        let animation;
+        sticker.addEventListener('pointerenter', event => {
+            if (event.pointerType !== 'mouse' || reducedMotion.matches) return;
+            const fresh = lastPointer && event.timeStamp - lastPointer.time < 100;
+            const clamp = (n, max) => Math.max(-max, Math.min(max, n));
+            const vx = fresh ? speed.x : 0, vy = fresh ? speed.y : 0;
+            const x = clamp(vx * 14, 18), y = clamp(vy * 14, 18), tilt = clamp(vx * 10, 12);
+            const stretch = Math.min(Math.hypot(vx, vy) * .04, .1);
+            if (animation) animation.cancel();
+            const base = getComputedStyle(sticker).transform;
+            const pose = (factor, scale) => `${base === 'none' ? '' : base} translate(${x * factor}px, ${y * factor}px) rotate(${tilt * factor}deg) scale(${scale})`;
+            animation = sticker.animate([{transform:pose(0,1),offset:0},{transform:pose(1,1+stretch),offset:.18},{transform:pose(-.42,1-stretch*.35),offset:.42},{transform:pose(.18,1+stretch*.12),offset:.65},{transform:pose(0,1),offset:1}], {duration:700,easing:'ease-out'});
+        });
+        reducedMotion.addEventListener('change', () => {if (reducedMotion.matches && animation) animation.cancel()});
+    });
+    window.addEventListener('blur', () => {lastPointer = null; speed = {x:0,y:0}});
+}
+
+// Reveal the desktop cloud one sticker at a time; retain the production mobile marquee.
+if (!reducedMotion.matches && 'animate' in Element.prototype) {
+    if (window.matchMedia('(min-width: 701px)').matches) {
+        const stickers = [...document.querySelectorAll('.hero-stickers-set:not(.hero-stickers-set-copy) .hero-sticker')]
+            .filter(sticker => getComputedStyle(sticker).display !== 'none');
+        stickers.forEach((sticker, index) => {
+            const drift = index % 2 ? 12 : -12;
+            const arrival = sticker.animate([
+                {opacity: 0, translate: `${drift}px -85px`, offset: 0},
+                {opacity: 1, translate: '0px 9px', offset: .65},
+                {opacity: 1, translate: '0px -5px', offset: .82},
+                {opacity: 1, translate: '0px 0px', offset: 1}
+            ], {duration: 850, delay: 250 + index * 90, easing: 'cubic-bezier(.22,.7,.25,1)', fill: 'backwards'});
+            reducedMotion.addEventListener('change', () => { if (reducedMotion.matches) arrival.cancel(); }, {once: true});
+        });
+    } else {
+        const track = document.querySelector('.hero-stickers');
+        if (track) track.animate([{opacity: 0}, {opacity: 1}], {duration: 700, delay: 350, fill: 'backwards'});
+    }
+}

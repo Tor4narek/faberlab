@@ -54,20 +54,18 @@ button, input, textarea {
     outline: 0
 }
 
-.material-symbols-outlined {
-    font-family: 'Material Symbols Outlined';
-    font-weight: normal;
-    font-style: normal;
-    font-size: 20px;
-    line-height: 1;
-    letter-spacing: normal;
-    text-transform: none;
-    white-space: nowrap;
-    word-wrap: normal;
-    direction: ltr;
-    font-feature-settings: 'liga';
-    -webkit-font-smoothing: antialiased;
-    font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24
+.lucide-icon {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    flex: none;
+    vertical-align: middle;
+    stroke-width: 1.8;
+}
+
+.nav-icon, .footer-icon {
+    width: 18px;
+    height: 18px;
 }
 
 a {
@@ -1299,3 +1297,54 @@ main.shell {
     font-style: normal;
     font-variation-settings: 'slnt' -10, 'wdth' 100, 'CTRS' 0
 }
+
+/* Hero sticker cloud: keep the production page and mobile marquee intact. */
+@media (min-width:701px){
+ .hero-stickers{width:360px;height:460px;right:-30px;top:125px}
+ .hero-sticker-architecture{left:135px;top:0;transform:rotate(7deg)}
+ .hero-sticker-design{left:65px;top:65px;transform:rotate(-9deg)}
+ .hero-sticker-code{left:auto;right:0;top:120px;transform:rotate(6deg)}
+ .hero-sticker-launch{left:55px;right:auto;top:180px;transform:rotate(7deg)}
+ .hero-sticker-ixd{right:0;top:245px;transform:rotate(-10deg)}
+ .hero-sticker-devops{right:auto;left:100px;top:260px;transform:rotate(-6deg)}
+ .hero-sticker-load{right:5px;top:325px;transform:rotate(5deg)}
+ .hero-sticker-analytics{left:90px;top:-70px;transform:rotate(-7deg)}
+ .hero-sticker-ai{right:5px;top:52px;transform:rotate(8deg)}
+ .hero-sticker-product{right:5px;top:385px;transform:rotate(-7deg)}
+ .hero-sticker-web{left:35px;top:330px;transform:rotate(8deg)}
+ .hero-sticker-research{left:45px;top:405px;transform:rotate(-5deg)}
+}
+@media (hover:hover) and (pointer:fine){.hero-stickers .sticker{pointer-events:auto}}
+
+/* A staggered cloud, with breathing room between the individual stickers. */
+@media (min-width:1101px){
+ .hero-stickers{top:150px;right:-20px;width:345px;height:370px}
+ .hero-sticker-analytics{left:100px;top:-35px;transform:rotate(-7deg)}
+ .hero-sticker-ai{right:4px;top:-30px;transform:rotate(8deg)}
+ .hero-sticker-design{left:30px;top:31px;transform:rotate(-6deg)}
+ .hero-sticker-architecture{left:auto;right:0;top:46px;transform:rotate(6deg)}
+ .hero-sticker-code{right:8px;top:108px;transform:rotate(5deg)}
+ .hero-sticker-ixd{right:auto;left:45px;top:110px;transform:rotate(-9deg)}
+ .hero-sticker-launch{left:30px;top:173px;transform:rotate(5deg)}
+ .hero-sticker-web{left:auto;right:0;top:177px;transform:rotate(-7deg)}
+ .hero-sticker-devops{left:53px;top:244px;transform:rotate(-6deg)}
+ .hero-sticker-load{right:0;top:247px;transform:rotate(5deg)}
+ .hero-sticker-research{left:15px;top:315px;transform:rotate(-5deg)}
+ .hero-sticker-product{right:3px;top:318px;transform:rotate(7deg)}
+}
+
+/* A lighter desktop composition with space around each sticker. */
+@media (min-width:1101px){
+ .hero-sticker-architecture,.hero-sticker-load,.hero-sticker-product,.hero-sticker-research{display:none}
+ .hero-sticker-analytics{left:95px;top:-15px;transform:rotate(-6deg)}
+ .hero-sticker-ai{right:0;top:-5px;transform:rotate(8deg)}
+ .hero-sticker-design{left:30px;top:75px;transform:rotate(-6deg)}
+ .hero-sticker-ixd{left:auto;right:4px;top:83px;transform:rotate(7deg)}
+ .hero-sticker-devops{left:36px;right:auto;top:173px;transform:rotate(-7deg)}
+ .hero-sticker-code{left:auto;right:0;top:165px;transform:rotate(5deg)}
+ .hero-sticker-launch{left:30px;right:auto;top:260px;transform:rotate(6deg)}
+ .hero-sticker-web{left:auto;right:0;top:270px;transform:rotate(-7deg)}
+}
+
+
+.navigation .lucide-icon,.site-footer .lucide-icon{width:18px;height:18px}
