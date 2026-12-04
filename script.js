@@ -146,6 +146,7 @@ if (form) {
             const result = await response.json().catch(() => ({}));
             if (!response.ok || result.success === false || result.success === 'false') throw new Error('Request failed');
 
+            if (typeof ym === 'function') ym(114882612, 'reachGoal', 'lead_sent');
             form.reset();
             contact.classList.remove('is-loading');
             contact.classList.add('is-success');
