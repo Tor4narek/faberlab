@@ -339,12 +339,17 @@
                         *<input name="name" type="text" autocomplete="name" placeholder="Иван Иванович" required maxlength="100"></label><label>Email
                         *<input name="email" type="email" autocomplete="email" placeholder="you@company.ru" required maxlength="254"></label>
                     </div>
-                    <label>Тема заявки
-                        <select name="topic" id="contact-topic">
-                            <option value="Обсудить проект">Обсудить проект</option>
-                            <option value="Бесплатный аудит">Бесплатный аудит</option>
-                        </select>
-                    </label>
+                    <div class="form-row">
+                        <label>Ник в Telegram (необязательно)
+                            <input name="telegram" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="@username" maxlength="64">
+                        </label>
+                        <label>Тема заявки
+                            <select name="topic" id="contact-topic">
+                                <option value="Обсудить проект">Обсудить проект</option>
+                                <option value="Бесплатный аудит">Бесплатный аудит</option>
+                            </select>
+                        </label>
+                    </div>
                     <label>О
                         проекте<textarea name="message" rows="3" maxlength="3000" placeholder="Мы хотим CRM-систему для школы"></textarea></label>
                     <label class="honeypot" aria-hidden="true">Сайт<input name="_honey" tabindex="-1" autocomplete="off"></label>
