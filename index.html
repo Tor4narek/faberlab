@@ -286,6 +286,18 @@
 </svg></a>
                 </article>
             </div>
+            <section class="service audit-offer" id="audit" aria-labelledby="audit-title">
+                <div class="service-content">
+                    <span class="sticker sticker-lime">ПЕРВЫЙ ШАГ</span>
+                    <h3 id="audit-title">Бесплатный аудит</h3>
+                    <p>Есть идея продукта, сайт на доработку или процесс, который команда всё ещё ведёт вручную? Разберём одну задачу и подскажем, с чего начать.</p>
+                </div>
+                <a class="button button-light" href="#contact" data-contact-topic="audit">Оставить заявку на аудит
+                    <svg class="lucide-icon" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+                    </svg>
+                </a>
+            </section>
         </section>
         <section class="contact" id="contact" aria-labelledby="contact-title">
             <div class="contact-heading"><h2 id="contact-title">Воплотим вашу идею<br>в реальность вместе.</h2>
@@ -327,6 +339,12 @@
                         *<input name="name" type="text" autocomplete="name" placeholder="Иван Иванович" required maxlength="100"></label><label>Email
                         *<input name="email" type="email" autocomplete="email" placeholder="you@company.ru" required maxlength="254"></label>
                     </div>
+                    <label>Тема заявки
+                        <select name="topic" id="contact-topic">
+                            <option value="Обсудить проект">Обсудить проект</option>
+                            <option value="Бесплатный аудит">Бесплатный аудит</option>
+                        </select>
+                    </label>
                     <label>О
                         проекте<textarea name="message" rows="3" maxlength="3000" placeholder="Мы хотим CRM-систему для школы"></textarea></label>
                     <label class="honeypot" aria-hidden="true">Сайт<input name="_honey" tabindex="-1" autocomplete="off"></label>

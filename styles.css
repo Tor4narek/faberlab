@@ -673,6 +673,41 @@ main.shell {
     }
 }
 
+.service.audit-offer {
+    min-height: 0;
+    margin-top: var(--space-24);
+    flex-direction: row;
+    align-items: center;
+    gap: var(--space-24);
+    scroll-margin-top: var(--anchor-offset)
+}
+
+.audit-offer .service-content {
+    max-width: 62ch;
+    gap: var(--space-16);
+    min-width: 0
+}
+
+.audit-offer .sticker {
+    align-self: flex-start
+}
+
+.audit-offer .button {
+    flex-shrink: 0
+}
+
+@media (max-width: 700px) {
+    .service.audit-offer {
+        flex-direction: column;
+        align-items: flex-start
+    }
+
+    .audit-offer .button {
+        width: 100%;
+        white-space: normal
+    }
+}
+
 .contact {
     margin: var(--section-space) 0 64px;
     background: var(--white);
@@ -746,7 +781,7 @@ main.shell {
     line-height: 20px
 }
 
-.contact-form input, .contact-form textarea {
+.contact-form input, .contact-form textarea, .contact-form select {
     width: 100%;
     border-radius: var(--radius-md);
     background: var(--surface-field);
@@ -757,8 +792,13 @@ main.shell {
     transition: background-color .3s var(--ease-out), box-shadow .4s var(--ease-out), transform .4s var(--ease-out)
 }
 
-.contact-form input {
+.contact-form input, .contact-form select {
     height: 60px
+}
+
+.contact-form select {
+    font-family: inherit;
+    border: 0
 }
 
 .contact-form textarea {
@@ -770,7 +810,7 @@ main.shell {
     color: var(--text-muted)
 }
 
-.contact-form input:focus, .contact-form textarea:focus {
+.contact-form input:focus, .contact-form textarea:focus, .contact-form select:focus {
     background: var(--white);
     box-shadow: 0 12px 32px rgba(226, 7, 76, .1);
     transform: translateY(-2px);
@@ -1224,7 +1264,7 @@ main.shell {
         height: 52px
     }
 
-    .contact-form input, .contact-form textarea {
+    .contact-form input, .contact-form textarea, .contact-form select {
         font-size: 16px;
         line-height: 24px;
         padding: 13px 16px
