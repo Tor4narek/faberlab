@@ -131,7 +131,7 @@ if (form) {
 
         const endpoint = form.dataset.endpoint.trim();
         if (!endpoint) {
-            status.textContent = 'Форма пока подключается. Напишите нам на faberlab@mail.ru.';
+            status.textContent = 'Форма пока подключается. Напишите нам на faberlab@inbox.ru.';
             return;
         }
 
@@ -172,7 +172,7 @@ if (form) {
             contact.setAttribute('aria-busy', 'false');
             setControlsDisabled(false);
             buttonLabel.textContent = 'Попробовать ещё раз';
-            status.textContent = 'Не получилось отправить заявку. Попробуйте ещё раз или напишите на faberlab@mail.ru.';
+            status.textContent = 'Не получилось отправить заявку. Попробуйте ещё раз или напишите на faberlab@inbox.ru.';
         }
     });
 }
