@@ -112,15 +112,7 @@ if (form) {
     const status = form.querySelector('.form-status');
     const button = form.querySelector('button[type="submit"]');
     const buttonLabel = button.querySelector('.button-label');
-    const topic = form.querySelector('#contact-topic');
-    const auditTopic = 'Бесплатный аудит';
-    const controls = form.querySelectorAll('input, textarea, select, button');
-
-    document.querySelectorAll('[data-contact-topic="audit"]').forEach(link => {
-        link.addEventListener('click', () => {
-            if (topic) topic.value = auditTopic;
-        });
-    });
+    const controls = form.querySelectorAll('input, textarea, button');
     const setControlsDisabled = disabled => controls.forEach(control => {
         control.disabled = disabled;
     });
@@ -136,9 +128,7 @@ if (form) {
         }
 
         const data = Object.fromEntries(new FormData(form));
-        data._subject = data.topic === auditTopic
-            ? 'Бесплатный аудит — заявка с сайта FaberLab'
-            : 'Новая заявка с сайта FaberLab';
+        data._subject = 'Новая заявка с сайта FaberLab';
         data._template = 'table';
         contact.classList.remove('is-success');
         contact.classList.add('is-loading');
